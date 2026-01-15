@@ -1,0 +1,114 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.resume-wrapper {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Header Layout (Flexbox for Image on Right) */
+.main-header {
+    display: flex;
+    justify-content: space-between; /* Pushes text left and image right */
+    align-items: flex-start;
+    border-bottom: 3px solid #2c3e50;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.main-header h1 {
+    font-size: 24px;
+    letter-spacing: 1px;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.contact-details p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Profile Picture Styling */
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    object-fit: cover; /* Ensures image isn't stretched */
+    border: 2px solid #2c3e50;
+    border-radius: 4px; /* Slight rounding on corners */
+}
+
+/* Section Styling */
+.resume-section {
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    background: #f8f9fa;
+    padding: 5px 10px;
+    border-left: 5px solid #2c3e50;
+}
+
+/* Personal Info Grid */
+.personal-info-grid {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 8px;
+    padding-left: 10px;
+}
+
+.label {
+    font-weight: bold;
+    color: #555;
+}
+
+/* Education Items */
+.edu-item {
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.edu-level {
+    font-weight: bold;
+    text-decoration: underline;
+    margin-bottom: 2px;
+}
+
+.school-name {
+    font-weight: 600;
+}
+
+.location, .date {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Skills List */
+.skills-list {
+    list-style-type: square;
+    margin-left: 30px;
+}
+
+/* Print Optimization */
+@media print {
+    body { background: none; padding: 0; }
+    .resume-wrapper { box-shadow: none; width: 100%; }
+}
